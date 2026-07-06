@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: zesty-lewin-de10bf7b63-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: zesty-lewin-de10bf7b63
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
